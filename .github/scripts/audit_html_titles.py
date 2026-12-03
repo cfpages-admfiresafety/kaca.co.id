@@ -167,13 +167,15 @@ def discover_html_files(root: Path, allow_untracked: bool = False) -> list[Path]
         if any(part in IGNORED_DIRS for part in candidate.parts):
             continue
         path = root / candidate if not candidate.is_absolute() else candidate
+        if path.is_symlink():
+            continue
         try:
             resolved = path.resolve()
         except OSError:
             continue
         if resolved_root not in resolved.parents:
             continue
-        if not resolved.is_file() or resolved.is_symlink():
+        if resolved.is_symlink() or not resolved.is_file():
             continue
         paths.append(path)
 
