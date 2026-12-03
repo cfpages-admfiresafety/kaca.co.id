@@ -48,7 +48,6 @@ jobs:
       REPORT_PATH: ${{ inputs.report_path }}
       REDIRECTS_PATH: ${{ inputs.redirects_path }}
       EXPECTED_COUNT: ${{ inputs.expected_count }}
-      MANIFEST_PATH: ${{ runner.temp }}/flatten-service-city-manifest.json
     steps:
       - name: Validate dispatch inputs
         run: |
@@ -77,6 +76,7 @@ jobs:
       - name: Build bounded move plan
         run: |
           set -euo pipefail
+          MANIFEST_PATH="$RUNNER_TEMP/flatten-service-city-manifest.json"
           python .github/scripts/flatten_service_city_pages.py \
             --root "$GITHUB_WORKSPACE" \
             --services "$SERVICES" \
@@ -93,6 +93,7 @@ jobs:
             echo "Dry run only; apply was not requested."
             exit 0
           fi
+          MANIFEST_PATH="$RUNNER_TEMP/flatten-service-city-manifest.json"
           python .github/scripts/flatten_service_city_pages.py \
             --root "$GITHUB_WORKSPACE" \
             --services "$SERVICES" \
@@ -110,6 +111,7 @@ jobs:
             echo "Dry run only; verification skipped."
             exit 0
           fi
+          MANIFEST_PATH="$RUNNER_TEMP/flatten-service-city-manifest.json"
           python .github/scripts/flatten_service_city_pages.py --root "$GITHUB_WORKSPACE" --verify --manifest "$MANIFEST_PATH"
 
       - name: Publish job summary
@@ -128,6 +130,7 @@ jobs:
             echo "Apply and commit were not both requested; no commit created."
             exit 0
           fi
+          MANIFEST_PATH="$RUNNER_TEMP/flatten-service-city-manifest.json"
           git add -f -- "$REPORT_PATH" "$REDIRECTS_PATH"
           python .github/scripts/flatten_service_city_pages.py --root "$GITHUB_WORKSPACE" --verify --manifest "$MANIFEST_PATH"
           if git diff --cached --quiet; then
