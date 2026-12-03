@@ -54,7 +54,8 @@ jobs:
           sys.path.insert(0,'.github/scripts')
           from audit_html_titles import TitleParser,discover_html_files
           H=re.compile(r'<head\b',re.I);C=re.compile(r'</head\s*>',re.I)
-          X=re.compile(r'<html\b',re.I);M=re.compile(r'\A\s*<meta\s+charset\s*=',re.I)\n          T=re.compile(r'<title\b[^>]*>.*?</title\s*>',re.I|re.S)
+          X=re.compile(r'<html\b',re.I);M=re.compile(r'\A\s*<meta\s+charset\s*=',re.I)
+          T=re.compile(r'<title\b[^>]*>.*?</title\s*>',re.I|re.S)
           def classify(p):
             raw=p.read_bytes();t=raw.decode('utf-8-sig');q=TitleParser();q.feed(t);q.close()
             if not q.titles or all(q.title_in_head):return 'ok',raw,t,''
