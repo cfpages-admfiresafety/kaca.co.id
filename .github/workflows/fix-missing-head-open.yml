@@ -53,4 +53,15 @@ jobs:
           from pathlib import Path
           sys.path.insert(0,'.github/scripts')
           from audit_html_titles import TitleParser,discover_html_files
-# HEAD_FIX_JOB_B
+          H=re.compile(r'<head\b',re.I);C=re.compile(r'</head\s*>',re.I)
+          X=re.compile(r'<html\b',re.I);M=re.compile(r'\A\s*<meta\s+charset\s*=',re.I)
+          def classify(p):
+            raw=p.read_bytes();t=raw.decode('utf-8-sig');q=TitleParser();q.feed(t);q.close()
+            if not q.titles or all(q.title_in_head):return 'ok',raw,t,''
+            why=[]
+            if H.search(t):why.append('head_open_exists')
+            if len(C.findall(t))!=1:why.append('head_close_not_unique')
+            if X.search(t):why.append('html_open_exists')
+            if not M.match(t):why.append('unexpected_prefix')
+            return ('bad' if why else 'candidate'),raw,t,','.join(why)
+# HEAD_FIX_JOB_C
