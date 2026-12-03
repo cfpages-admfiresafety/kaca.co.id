@@ -40,4 +40,17 @@ jobs:
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           fetch-depth: 1
-# HEAD_FIX_JOB_A
+      - name: Set up Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.11'
+      - name: Audit and optionally apply head fix
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import codecs,json,os,re,stat,sys,tempfile
+          from pathlib import Path
+          sys.path.insert(0,'.github/scripts')
+          from audit_html_titles import TitleParser,discover_html_files
+# HEAD_FIX_JOB_B
