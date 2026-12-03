@@ -64,4 +64,16 @@ jobs:
             if X.search(t):why.append('html_open_exists')
             if not M.match(t):why.append('unexpected_prefix')
             return ('bad' if why else 'candidate'),raw,t,','.join(why)
-# HEAD_FIX_JOB_C
+          files=discover_html_files(Path('.'),False);cand=[];bad=[]
+          for p in files:
+            s,raw,t,why=classify(p)
+            if s=='candidate':cand.append((p,raw,t))
+            elif s=='bad':bad.append((p.as_posix(),why))
+          if bad:
+            print('blocked='+str(len(bad)),file=sys.stderr);sys.exit(1)
+          n=int(os.environ['EXPECTED'])
+          if len(cand) not in (n,0):
+            print('expected '+str(n)+' or 0, found '+str(len(cand)),file=sys.stderr);sys.exit(1)
+          mf=Path(os.environ['RUNNER_TEMP'])/'head-fix-manifest.txt'
+          mf.write_text(''.join(p.as_posix()+'\n' for p,_,_ in cand),encoding='utf-8')
+# HEAD_FIX_JOB_D
