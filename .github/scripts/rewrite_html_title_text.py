@@ -221,13 +221,13 @@ def verify(root: Path, manifest_path: Path) -> bool:
 def parse_args(argv: list[str]) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", required=True)
-    parser.add_argument("--mode", required=True, choices=["replace_suffix", "dedupe_brand", "service_city_pipe", "enforce_brand"])
+    parser.add_argument("--mode", choices=["replace_suffix", "dedupe_brand", "service_city_pipe", "enforce_brand"])
     parser.add_argument("--scope", default="all", choices=["all", "service_city"])
     parser.add_argument("--services", default="")
     parser.add_argument("--cities", default="")
     parser.add_argument("--from-suffix", default="")
     parser.add_argument("--to-suffix", default="")
-    parser.add_argument("--expected-changes", type=int, required=True)
+    parser.add_argument("--expected-changes", type=int)
     parser.add_argument("--apply", action="store_true")
     parser.add_argument("--verify", action="store_true")
     parser.add_argument("--manifest", required=True)
@@ -247,6 +247,9 @@ def main(argv: list[str] | None = None) -> int:
         return 2
     if args.verify:
         return 0 if verify(root, Path(args.manifest)) else 1
+    if not args.mode or args.expected_changes is None:
+        print("error: --mode and --expected-changes are required unless --verify is used", file=sys.stderr)
+        return 2
     try:
         report_path = inside_root(root, args.report)
         if not args.report.endswith(".md"):

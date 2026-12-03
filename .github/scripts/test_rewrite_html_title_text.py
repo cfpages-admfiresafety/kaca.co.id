@@ -140,8 +140,16 @@ class RewriteHtmlTitleTextTests(unittest.TestCase):
         manifest = self.base / "manifest.json"
         rewrite.write_manifest(manifest, rows, "reports/rewrite.md")
         self.assertTrue(rewrite.verify(self.root, manifest))
+        self.assertEqual(
+            rewrite.main(["--root", str(self.root), "--verify", "--manifest", str(manifest)]),
+            0,
+        )
         self.write("unexpected.html", "unexpected")
         self.assertFalse(rewrite.verify(self.root, manifest))
+        self.assertEqual(
+            rewrite.main(["--root", str(self.root), "--verify", "--manifest", str(manifest)]),
+            1,
+        )
 
 
     def test_report_escapes_pipe_in_old_title(self):
