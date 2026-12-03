@@ -1,1 +1,43 @@
-# HEAD_FIX_WORKFLOW
+name: Fix Missing Head Open Tag
+
+on:
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: 'Apply the missing opening head tag fix'
+        required: true
+        default: false
+        type: boolean
+      commit:
+        description: 'Commit applied head tag fixes'
+        required: true
+        default: false
+        type: boolean
+      expected_count:
+        description: 'Expected affected file count before the fix'
+        required: true
+        default: '168'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fix-missing-head-open-${{ github.repository }}
+  cancel-in-progress: false
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      APPLY: ${{ inputs.apply }}
+      COMMIT: ${{ inputs.commit }}
+      EXPECTED: ${{ inputs.expected_count }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+# HEAD_FIX_JOB_A
