@@ -83,4 +83,17 @@ jobs:
             data=bom+('<head>'+nl+t).encode();fd,tmp=tempfile.mkstemp(dir=p.parent,prefix='.head-',suffix='.tmp')
             with os.fdopen(fd,'wb') as f:f.write(data)
             os.chmod(tmp,stat.S_IMODE(p.stat().st_mode));os.replace(tmp,p)
-# HEAD_FIX_JOB_E
+          for p in files:
+            if classify(p)[0]!='ok':
+              print('postcondition failed: '+p.as_posix(),file=sys.stderr);sys.exit(1)
+          print('applied='+str(len(cand)))
+          PY
+      - name: Audit postcondition
+        if: env.APPLY == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          python .github/scripts/audit_html_titles.py --root . --output reports/.head-fix-audit.md --repo "$GITHUB_REPOSITORY" --branch "$GITHUB_REF_NAME" --expected-brand Kaca.co.id --min-chars 25 --max-chars 60
+          grep -q '| `title_outside_head` | 0 |' reports/.head-fix-audit.md
+          rm -f reports/.head-fix-audit.md
+# HEAD_FIX_JOB_F
