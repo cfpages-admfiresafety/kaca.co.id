@@ -109,4 +109,15 @@ jobs:
           if e:print('Unexpected changed paths: '+', '.join(e));sys.exit(1)
           print('changed_paths='+str(len(c)))
           PY
-# HEAD_FIX_JOB_G
+      - name: Commit applied fixes
+        if: env.APPLY == 'true' && env.COMMIT == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          while IFS= read -r p; do git add -f -- "$p"; done < "$RUNNER_TEMP/head-fix-manifest.txt"
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "fix: restore missing opening head tag"
+          git push origin "HEAD:$GITHUB_REF_NAME"
+
