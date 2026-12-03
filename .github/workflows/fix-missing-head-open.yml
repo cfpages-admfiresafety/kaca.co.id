@@ -96,4 +96,17 @@ jobs:
           python .github/scripts/audit_html_titles.py --root . --output reports/.head-fix-audit.md --repo "$GITHUB_REPOSITORY" --branch "$GITHUB_REF_NAME" --expected-brand Kaca.co.id --min-chars 25 --max-chars 60
           grep -q '| `title_outside_head` | 0 |' reports/.head-fix-audit.md
           rm -f reports/.head-fix-audit.md
-# HEAD_FIX_JOB_F
+      - name: Guard changed paths
+        if: env.APPLY == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import os,subprocess,sys
+          a={x.strip() for x in open(os.environ['RUNNER_TEMP']+'/head-fix-manifest.txt') if x.strip()}
+          c=set(subprocess.check_output(['git','diff','--name-only'],text=True).splitlines())
+          e=sorted(c-a)
+          if e:print('Unexpected changed paths: '+', '.join(e));sys.exit(1)
+          print('changed_paths='+str(len(c)))
+          PY
+# HEAD_FIX_JOB_G
