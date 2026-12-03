@@ -1,0 +1,125 @@
+name: Enforce Universal Kaca Brand Title Suffix
+
+on:
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: 'Apply the 169 missing-brand suffix additions; false only writes the Markdown plan'
+        required: true
+        default: false
+        type: boolean
+      commit_changes:
+        description: 'Commit and push applied changes; requires apply=true'
+        required: true
+        default: false
+        type: boolean
+      report_path:
+        description: 'Relative Markdown report path inside the repository'
+        required: true
+        default: 'reports/title-brand-suffix-report.md'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: title-brand-suffix-${{ github.repository }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  enforce-brand-suffix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      APPLY: ${{ inputs.apply }}
+      COMMIT_CHANGES: ${{ inputs.commit_changes }}
+      REPORT_PATH: ${{ inputs.report_path }}
+    steps:
+      - name: Validate dispatch inputs
+        run: |
+          set -euo pipefail
+          if [ "$COMMIT_CHANGES" = "true" ] && [ "$APPLY" != "true" ]; then
+            echo "commit_changes=true requires apply=true" >&2
+            exit 1
+          fi
+
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.11'
+
+      - name: Validate companion engine
+        run: python .github/scripts/rewrite_html_title_text.py --help
+
+      - name: Run companion regression tests
+        run: python .github/scripts/test_rewrite_html_title_text.py
+
+      - name: Build bounded rewrite plan
+        run: |
+          set -euo pipefail
+          MANIFEST_PATH="$RUNNER_TEMP/title-brand-suffix-manifest.json"
+          python .github/scripts/rewrite_html_title_text.py \
+            --root "$GITHUB_WORKSPACE" \
+            --mode enforce_brand \
+            --expected-changes 169 \
+            --report "$REPORT_PATH" \
+            --manifest "$MANIFEST_PATH"
+
+      - name: Apply bounded rewrite
+        run: |
+          set -euo pipefail
+          if [ "$APPLY" != "true" ]; then
+            echo "Dry run only; apply was not requested."
+            exit 0
+          fi
+          MANIFEST_PATH="$RUNNER_TEMP/title-brand-suffix-manifest.json"
+          python .github/scripts/rewrite_html_title_text.py \
+            --root "$GITHUB_WORKSPACE" \
+            --mode enforce_brand \
+            --expected-changes 169 \
+            --report "$REPORT_PATH" \
+            --manifest "$MANIFEST_PATH" \
+            --apply
+
+      - name: Verify exact changed-path set
+        run: |
+          set -euo pipefail
+          if [ "$APPLY" != "true" ]; then
+            echo "Dry run only; verification skipped."
+            exit 0
+          fi
+          MANIFEST_PATH="$RUNNER_TEMP/title-brand-suffix-manifest.json"
+          python .github/scripts/rewrite_html_title_text.py --root "$GITHUB_WORKSPACE" --verify --manifest "$MANIFEST_PATH"
+
+      - name: Publish job summary
+        run: |
+          set -euo pipefail
+          {
+            echo "### Universal brand suffix enforcement"
+            echo "Report: \`$REPORT_PATH\`"
+            sed -n '1,12p' "$REPORT_PATH"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit verified changes
+        run: |
+          set -euo pipefail
+          if [ "$APPLY" != "true" ] || [ "$COMMIT_CHANGES" != "true" ]; then
+            echo "Apply and commit were not both requested; no commit created."
+            exit 0
+          fi
+          MANIFEST_PATH="$RUNNER_TEMP/title-brand-suffix-manifest.json"
+          git add -A -- .
+          python .github/scripts/rewrite_html_title_text.py --root "$GITHUB_WORKSPACE" --verify --manifest "$MANIFEST_PATH"
+          if git diff --cached --quiet; then
+            echo "No rewrite changes to publish."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: enforce universal Kaca brand title suffix"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

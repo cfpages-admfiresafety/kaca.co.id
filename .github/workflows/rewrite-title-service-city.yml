@@ -1,0 +1,133 @@
+name: Rewrite Service City Titles
+
+on:
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: 'Apply the 490 service-city title rewrites; false only writes the Markdown plan'
+        required: true
+        default: false
+        type: boolean
+      commit_changes:
+        description: 'Commit and push applied changes; requires apply=true'
+        required: true
+        default: false
+        type: boolean
+      report_path:
+        description: 'Relative Markdown report path inside the repository'
+        required: true
+        default: 'reports/title-service-city-report.md'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: title-service-city-${{ github.repository }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  rewrite-service-city:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      SERVICES: 'curtain-wall,dinding-kaca-spider,kaca-cermin,kaca-grafir,kaca-inlay,kaca-patri,kaca-spider,kaca-tempered,kanopi-kaca,kanopi-kaca-spider,partisi-kaca,pintu-kaca,railing-kaca,shower-box'
+      CITIES: 'bandung,banjar,bekasi,bintaro,bogor,cianjur,cikampek,cikarang,cilegon,cileungsi,cimahi,cinere,ciputat,cirebon,depok,garut,indramayu,jakarta-barat,jakarta-pusat,jakarta-selatan,jakarta-timur,jakarta-utara,karawang,kepulauan-seribu,kuningan,majalengka,pangandaran,purwakarta,subang,sukabumi,sumedang,tangerang,tangerang-selatan,tanggerang-selatan,tasikmalaya'
+      APPLY: ${{ inputs.apply }}
+      COMMIT_CHANGES: ${{ inputs.commit_changes }}
+      REPORT_PATH: ${{ inputs.report_path }}
+    steps:
+      - name: Validate dispatch inputs
+        run: |
+          set -euo pipefail
+          if [ "$COMMIT_CHANGES" = "true" ] && [ "$APPLY" != "true" ]; then
+            echo "commit_changes=true requires apply=true" >&2
+            exit 1
+          fi
+
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.11'
+
+      - name: Validate companion engine
+        run: python .github/scripts/rewrite_html_title_text.py --help
+
+      - name: Run companion regression tests
+        run: python .github/scripts/test_rewrite_html_title_text.py
+
+      - name: Build bounded rewrite plan
+        run: |
+          set -euo pipefail
+          MANIFEST_PATH="$RUNNER_TEMP/title-service-city-manifest.json"
+          python .github/scripts/rewrite_html_title_text.py \
+            --root "$GITHUB_WORKSPACE" \
+            --mode service_city_pipe \
+            --scope service_city \
+            --services "$SERVICES" \
+            --cities "$CITIES" \
+            --expected-changes 490 \
+            --report "$REPORT_PATH" \
+            --manifest "$MANIFEST_PATH"
+
+      - name: Apply bounded rewrite
+        run: |
+          set -euo pipefail
+          if [ "$APPLY" != "true" ]; then
+            echo "Dry run only; apply was not requested."
+            exit 0
+          fi
+          MANIFEST_PATH="$RUNNER_TEMP/title-service-city-manifest.json"
+          python .github/scripts/rewrite_html_title_text.py \
+            --root "$GITHUB_WORKSPACE" \
+            --mode service_city_pipe \
+            --scope service_city \
+            --services "$SERVICES" \
+            --cities "$CITIES" \
+            --expected-changes 490 \
+            --report "$REPORT_PATH" \
+            --manifest "$MANIFEST_PATH" \
+            --apply
+
+      - name: Verify exact changed-path set
+        run: |
+          set -euo pipefail
+          if [ "$APPLY" != "true" ]; then
+            echo "Dry run only; verification skipped."
+            exit 0
+          fi
+          MANIFEST_PATH="$RUNNER_TEMP/title-service-city-manifest.json"
+          python .github/scripts/rewrite_html_title_text.py --root "$GITHUB_WORKSPACE" --verify --manifest "$MANIFEST_PATH"
+
+      - name: Publish job summary
+        run: |
+          set -euo pipefail
+          {
+            echo "### Service-city title rewrite"
+            echo "Report: \`$REPORT_PATH\`"
+            sed -n '1,12p' "$REPORT_PATH"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit verified changes
+        run: |
+          set -euo pipefail
+          if [ "$APPLY" != "true" ] || [ "$COMMIT_CHANGES" != "true" ]; then
+            echo "Apply and commit were not both requested; no commit created."
+            exit 0
+          fi
+          MANIFEST_PATH="$RUNNER_TEMP/title-service-city-manifest.json"
+          git add -A -- .
+          python .github/scripts/rewrite_html_title_text.py --root "$GITHUB_WORKSPACE" --verify --manifest "$MANIFEST_PATH"
+          if git diff --cached --quiet; then
+            echo "No rewrite changes to publish."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: rewrite service-city titles without pipes"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
