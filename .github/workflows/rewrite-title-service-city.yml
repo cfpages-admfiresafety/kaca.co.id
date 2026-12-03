@@ -36,6 +36,7 @@ jobs:
       APPLY: ${{ inputs.apply }}
       COMMIT_CHANGES: ${{ inputs.commit_changes }}
       REPORT_PATH: ${{ inputs.report_path }}
+      PYTHONDONTWRITEBYTECODE: '1'
     steps:
       - name: Validate dispatch inputs
         run: |
