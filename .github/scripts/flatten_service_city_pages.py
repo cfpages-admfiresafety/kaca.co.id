@@ -118,9 +118,8 @@ def redirect_block(rows: list[dict]) -> str:
     lines = [REDIRECT_START]
     for row in rows:
         slug = row["slug"]
-        lines.append(f"/{slug} /{slug}.html 301")
-        lines.append(f"/{slug}/ /{slug}.html 301")
-        lines.append(f"/{slug}/index.html /{slug}.html 301")
+        lines.append(f"/{slug}/ /{slug} 301")
+        lines.append(f"/{slug}/index.html /{slug} 301")
     lines.append(REDIRECT_END)
     return "\n".join(lines) + "\n"
 

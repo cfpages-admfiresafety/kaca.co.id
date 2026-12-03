@@ -89,7 +89,7 @@ class FlattenServiceCityPagesTests(unittest.TestCase):
         second = audit.upsert_redirects(first, block)
         self.assertEqual(first, second)
         self.assertIn("# keep me", first)
-        self.assertEqual(first.count("/kaca-tempered-bandung/ /kaca-tempered-bandung.html 301"), 1)
+        self.assertEqual(first.count("/kaca-tempered-bandung/ /kaca-tempered-bandung 301"), 1)
 
     def test_apply_and_verify_allow_only_expected_paths(self):
         self.write("kaca-tempered-bandung/index.html", "<title>Bandung</title>")
@@ -141,9 +141,15 @@ class FlattenServiceCityPagesTests(unittest.TestCase):
         existing = f"# before\n{block}# middle\n{block}# after\n"
         result = audit.upsert_redirects(existing, block)
         self.assertEqual(result.count(audit.REDIRECT_START), 1)
-        self.assertEqual(result.count("/kaca-tempered-bandung/ /kaca-tempered-bandung.html 301"), 1)
+        self.assertEqual(result.count("/kaca-tempered-bandung/ /kaca-tempered-bandung 301"), 1)
         self.assertIn("# before", result)
         self.assertIn("# after", result)
+
+    def test_redirect_block_targets_clean_urls_without_loops(self):
+        block = audit.redirect_block([{"slug": "kaca-tempered-bandung"}])
+        self.assertIn("/kaca-tempered-bandung/ /kaca-tempered-bandung 301", block)
+        self.assertNotIn(" /kaca-tempered-bandung.html 301", block)
+        self.assertNotIn("/kaca-tempered-bandung /kaca-tempered-bandung 301", block)
 
     def test_invalid_slugs_are_rejected(self):
         with self.assertRaises(ValueError):
