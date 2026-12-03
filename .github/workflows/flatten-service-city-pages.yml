@@ -48,6 +48,7 @@ jobs:
       REPORT_PATH: ${{ inputs.report_path }}
       REDIRECTS_PATH: ${{ inputs.redirects_path }}
       EXPECTED_COUNT: ${{ inputs.expected_count }}
+      PYTHONDONTWRITEBYTECODE: '1'
     steps:
       - name: Validate dispatch inputs
         run: |
