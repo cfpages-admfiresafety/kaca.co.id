@@ -1,0 +1,104 @@
+name: HTML Title Audit
+
+on:
+  workflow_dispatch:
+    inputs:
+      report_path:
+        description: 'Relative Markdown report path inside the repository'
+        required: true
+        default: 'reports/html-title-audit.md'
+        type: string
+      expected_brand:
+        description: 'Optional brand that every title should contain (example: Kaca.co.id)'
+        required: false
+        default: ''
+        type: string
+      min_chars:
+        description: 'Minimum accepted title length'
+        required: true
+        default: '25'
+        type: string
+      max_chars:
+        description: 'Maximum accepted title length'
+        required: true
+        default: '60'
+        type: string
+      commit_report:
+        description: 'Commit the generated Markdown report to this branch'
+        required: true
+        default: true
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: html-title-audit-${{ github.repository }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  html-title-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      REPORT_PATH: ${{ inputs.report_path }}
+      EXPECTED_BRAND: ${{ inputs.expected_brand }}
+      MIN_CHARS: ${{ inputs.min_chars }}
+      MAX_CHARS: ${{ inputs.max_chars }}
+      COMMIT_REPORT: ${{ inputs.commit_report }}
+      REPO_SLUG: ${{ github.repository }}
+      BRANCH_NAME: ${{ github.ref_name }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.11'
+
+      - name: Validate companion engine
+        run: python .github/scripts/audit_html_titles.py --help
+
+      - name: Run companion regression tests
+        run: python .github/scripts/test_audit_html_titles.py
+
+      - name: Build Markdown title audit
+        run: |
+          set -euo pipefail
+          python .github/scripts/audit_html_titles.py \
+            --root "$GITHUB_WORKSPACE" \
+            --output "$REPORT_PATH" \
+            --repo "$REPO_SLUG" \
+            --branch "$BRANCH_NAME" \
+            --expected-brand "$EXPECTED_BRAND" \
+            --min-chars "$MIN_CHARS" \
+            --max-chars "$MAX_CHARS"
+
+      - name: Publish job summary
+        run: |
+          set -euo pipefail
+          {
+            echo "### HTML title audit"
+            echo "Report: \`$REPORT_PATH\`"
+            sed -n '1,16p' "$REPORT_PATH"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit generated report
+        run: |
+          set -euo pipefail
+          if [ "$COMMIT_REPORT" != "true" ]; then
+            echo "Commit disabled by workflow input; report was generated but not committed."
+            exit 0
+          fi
+          git add -f -- "$REPORT_PATH"
+          if git diff --cached --quiet -- "$REPORT_PATH"; then
+            echo "Report unchanged; no commit created."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update HTML title audit report"
+          git push origin "HEAD:$BRANCH_NAME"
