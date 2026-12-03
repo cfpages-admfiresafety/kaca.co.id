@@ -76,4 +76,11 @@ jobs:
             print('expected '+str(n)+' or 0, found '+str(len(cand)),file=sys.stderr);sys.exit(1)
           mf=Path(os.environ['RUNNER_TEMP'])/'head-fix-manifest.txt'
           mf.write_text(''.join(p.as_posix()+'\n' for p,_,_ in cand),encoding='utf-8')
-# HEAD_FIX_JOB_D
+          print(json.dumps({'mode':os.environ['APPLY'],'scanned':len(files),'candidates':len(cand)}))
+          if os.environ['APPLY']!='true':sys.exit(0)
+          for p,raw,t in cand:
+            nl='\r\n' if '\r\n' in t else '\n';bom=codecs.BOM_UTF8 if raw.startswith(codecs.BOM_UTF8) else b''
+            data=bom+('<head>'+nl+t).encode();fd,tmp=tempfile.mkstemp(dir=p.parent,prefix='.head-',suffix='.tmp')
+            with os.fdopen(fd,'wb') as f:f.write(data)
+            os.chmod(tmp,stat.S_IMODE(p.stat().st_mode));os.replace(tmp,p)
+# HEAD_FIX_JOB_E
