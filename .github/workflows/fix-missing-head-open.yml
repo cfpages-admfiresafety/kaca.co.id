@@ -54,7 +54,7 @@ jobs:
           sys.path.insert(0,'.github/scripts')
           from audit_html_titles import TitleParser,discover_html_files
           H=re.compile(r'<head\b',re.I);C=re.compile(r'</head\s*>',re.I)
-          X=re.compile(r'<html\b',re.I);M=re.compile(r'\A\s*<meta\s+charset\s*=',re.I)
+          X=re.compile(r'<html\b',re.I);M=re.compile(r'\A\s*<meta\s+charset\s*=',re.I)\n          T=re.compile(r'<title\b[^>]*>.*?</title\s*>',re.I|re.S)
           def classify(p):
             raw=p.read_bytes();t=raw.decode('utf-8-sig');q=TitleParser();q.feed(t);q.close()
             if not q.titles or all(q.title_in_head):return 'ok',raw,t,''
@@ -80,6 +80,9 @@ jobs:
           if os.environ['APPLY']!='true':sys.exit(0)
           for p,raw,t in cand:
             nl='\r\n' if '\r\n' in t else '\n';bom=codecs.BOM_UTF8 if raw.startswith(codecs.BOM_UTF8) else b''
+            m=T.search(t);hc=t.lower().find('</head>')
+            if m and hc>=0 and m.start()>hc:
+              block=m.group(0).strip();t=t[:m.start()]+t[m.end():];hc=t.lower().find('</head>');t=t[:hc]+block+nl+t[hc:]
             data=bom+('<head>'+nl+t).encode();fd,tmp=tempfile.mkstemp(dir=p.parent,prefix='.head-',suffix='.tmp')
             with os.fdopen(fd,'wb') as f:f.write(data)
             os.chmod(tmp,stat.S_IMODE(p.stat().st_mode));os.replace(tmp,p)
