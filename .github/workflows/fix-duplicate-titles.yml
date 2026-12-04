@@ -1,1 +1,37 @@
-# DUP_FIX_WORKFLOW
+name: Fix Duplicate Titles
+
+on:
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: 'Apply duplicate title fixes'
+        required: true
+        default: false
+        type: boolean
+      commit:
+        description: 'Commit applied duplicate title fixes'
+        required: true
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fix-duplicate-titles-${{ github.repository }}
+  cancel-in-progress: false
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      APPLY: ${{ inputs.apply }}
+      COMMIT: ${{ inputs.commit }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+# DUP_FIX_JOB_A
