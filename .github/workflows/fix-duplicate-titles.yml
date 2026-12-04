@@ -72,4 +72,18 @@ jobs:
           mf.write_text(''.join(p+'\n' for p,_ in changes),encoding='utf-8')
           print(json.dumps({'mode':os.environ['APPLY'],'files':len(changes)}))
           if os.environ['APPLY']!='true':sys.exit(0)
-# DUP_FIX_JOB_C
+          for p,t in changes:
+            path=Path(p);raw=path.read_bytes();bom=codecs.BOM_UTF8 if raw.startswith(codecs.BOM_UTF8) else b''
+            fd,tmp=tempfile.mkstemp(dir=path.parent,prefix='.dup-',suffix='.tmp')
+            with os.fdopen(fd,'wb') as f:f.write(bom+t.encode())
+            os.chmod(tmp,stat.S_IMODE(path.stat().st_mode));os.replace(tmp,path)
+          for p,newtitle in PAGINATION.items():
+            if f'<title>{newtitle}</title>' not in Path(p).read_text(encoding='utf-8-sig'):
+              print('postcondition failed: '+p,file=sys.stderr);sys.exit(1)
+          final=Path(art).read_text(encoding='utf-8-sig')
+          for a,b in REPS.items():
+            if b not in final or a in final:
+              print('postcondition failed: '+art,file=sys.stderr);sys.exit(1)
+          print('applied='+str(len(changes)))
+          PY
+# DUP_FIX_JOB_D
