@@ -53,4 +53,23 @@ jobs:
             '<meta property="og:title" content="Apa Keunggulan Kaca Tempered dan Laminated?">':'<meta property="og:title" content="Keunggulan Kaca Tempered dan Laminated">',
             '<meta name="twitter:title" content="Apa Keunggulan Kaca Tempered dan Laminated?">':'<meta name="twitter:title" content="Keunggulan Kaca Tempered dan Laminated">'
           }
-# DUP_FIX_JOB_B
+          changes=[];bad=[]
+          for p,newtitle in PAGINATION.items():
+            t=Path(p).read_text(encoding='utf-8-sig')
+            a=f'<title>{OLD}</title>';b=f'<title>{newtitle}</title>'
+            if t.count(a)!=1 or t.count(b)!=0:bad.append(p)
+            else:changes.append((p,t.replace(a,b)))
+          art='berita/keunggulan-kaca-tempered.html';t=Path(art).read_text(encoding='utf-8-sig')
+          for a,b in REPS.items():
+            if t.count(a)!=1:bad.append(art+' missing '+a[:40])
+            else:t=t.replace(a,b)
+          if not bad:changes.append((art,t))
+          if bad:
+            print('blocked='+str(len(bad))+' '+str(bad[:5]),file=sys.stderr);sys.exit(1)
+          if len(changes)!=4:
+            print('expected 4 changes, got '+str(len(changes)),file=sys.stderr);sys.exit(1)
+          mf=Path(os.environ['RUNNER_TEMP'])/'duplicate-title-manifest.txt'
+          mf.write_text(''.join(p+'\n' for p,_ in changes),encoding='utf-8')
+          print(json.dumps({'mode':os.environ['APPLY'],'files':len(changes)}))
+          if os.environ['APPLY']!='true':sys.exit(0)
+# DUP_FIX_JOB_C
