@@ -12,8 +12,8 @@
 | Metric | Count |
 |---|---:|
 | Files scanned | 717 |
-| PASS | 287 |
-| REVIEW | 430 |
+| PASS | 292 |
+| REVIEW | 425 |
 
 ## Issue counts
 
@@ -25,11 +25,11 @@
 | `multiple_titles` | 0 |
 | `title_outside_head` | 0 |
 | `title_recovered` | 0 |
-| `too_short` | 5 |
+| `too_short` | 2 |
 | `too_long` | 423 |
 | `missing_brand` | 0 |
 | `repeated_brand` | 0 |
-| `duplicate_title` | 6 |
+| `duplicate_title` | 0 |
 | `placeholder_title` | 0 |
 | `title_truncated` | 0 |
 
@@ -96,7 +96,7 @@
 | [berita/5-jenis-kaca-privacy.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/5-jenis-kaca-privacy.html) | 5 Jenis Kaca Privacy yang Sesuai Dengan Kebutuhan Anda - Kaca.co.id | 67 | 1 | 8 | REVIEW | `too_long` |
 | [berita/5-tanda-untuk-segera-mengganti-kaca-anda.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/5-tanda-untuk-segera-mengganti-kaca-anda.html) | 5 Tanda Untuk Segera Mengganti Kaca Anda - Kaca.co.id | 53 | 1 | 8 | PASS | - |
 | [berita/5-tips-memilih-meja-kaca.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/5-tips-memilih-meja-kaca.html) | 5 Tips Memilih Meja Kaca yang Sempurna untuk Dekorasi Tempat Anda - Kaca.co.id | 78 | 1 | 8 | REVIEW | `too_long` |
-| [berita/apa-keunggulan-kaca-tempered-dan-laminated.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/apa-keunggulan-kaca-tempered-dan-laminated.html) | Apa Keunggulan Kaca Tempered dan Laminated? - Kaca.co.id | 56 | 1 | 8 | REVIEW | `duplicate_title` |
+| [berita/apa-keunggulan-kaca-tempered-dan-laminated.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/apa-keunggulan-kaca-tempered-dan-laminated.html) | Apa Keunggulan Kaca Tempered dan Laminated? - Kaca.co.id | 56 | 1 | 8 | PASS | - |
 | [berita/apa-saja-keunggulan-kaca-meja.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/apa-saja-keunggulan-kaca-meja.html) | Apa Saja Keunggulan Kaca Pada Penggunaan Meja kaca? - Kaca.co.id | 64 | 1 | 8 | REVIEW | `too_long` |
 | [berita/apa-saja-manfaat-kaca-float.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/apa-saja-manfaat-kaca-float.html) | Apa Saja Manfaat Kaca Float? - Kaca.co.id | 41 | 1 | 8 | PASS | - |
 | [berita/apakah-balkon-kaca-tempered.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/apakah-balkon-kaca-tempered.html) | Apakah Balkon Memerlukan Kaca Tempered ? - Kaca.co.id | 53 | 1 | 8 | PASS | - |
@@ -113,7 +113,7 @@
 | [berita/ciri-baik-cermin-kamar-mandi.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/ciri-baik-cermin-kamar-mandi.html) | Apa Ciri Kaca yang Baik Untuk Cermin Kamar Mandi? - Kaca.co.id | 62 | 1 | 8 | REVIEW | `too_long` |
 | [berita/desain-kanopi-kaca-minimalis.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/desain-kanopi-kaca-minimalis.html) | Seperti Apakah Desain Kanopi Kaca Minimalis? - Kaca.co.id | 57 | 1 | 8 | PASS | - |
 | [berita/fungsi-kaca-pvb-pada-kaca-laminasi.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/fungsi-kaca-pvb-pada-kaca-laminasi.html) | Fungsi Utama Lapisan Polyvinyl Butyral Pada Kaca Laminasi - Kaca.co.id | 70 | 1 | 8 | REVIEW | `too_long` |
-| [berita/index.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/index.html) | Berita - Kaca.co.id | 19 | 1 | 10 | REVIEW | `too_short`, `duplicate_title` |
+| [berita/index.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/index.html) | Berita - Kaca.co.id | 19 | 1 | 10 | REVIEW | `too_short` |
 | [berita/informasi-untuk-memilih-kaca-tempered-terbaik.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/informasi-untuk-memilih-kaca-tempered-terbaik.html) | Yang Perlu Anda Ketahui Dalam Memilih Pintu Kaca Tempered - Kaca.co.id | 70 | 1 | 8 | REVIEW | `too_long` |
 | [berita/jenis-kaca-anti-peluru-fungsi.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/jenis-kaca-anti-peluru-fungsi.html) | Jenis Kaca Yang Dapat Menahan Peluru - Kaca.co.id | 49 | 1 | 8 | PASS | - |
 | [berita/jenis-kaca-fungsinya.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/jenis-kaca-fungsinya.html) | Beberapa Jenis Kaca Beserta Fungsinya - Kaca.co.id | 50 | 1 | 8 | PASS | - |
@@ -173,7 +173,7 @@
 | [berita/kenal-kaca-stopsol.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/kenal-kaca-stopsol.html) | Mengenal Lebih Dalam Kaca Stopsol - Kaca.co.id | 46 | 1 | 8 | PASS | - |
 | [berita/kesalahan-saat-membeli-kaca.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/kesalahan-saat-membeli-kaca.html) | Kesalahan Umum Yang Sering Terjadi Saat Membeli Kaca - Kaca.co.id | 65 | 1 | 8 | REVIEW | `too_long` |
 | [berita/ketebalan-kaca-meja.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/ketebalan-kaca-meja.html) | Ketebalan Kaca Yang Tepat untuk Permukaan Meja - Kaca.co.id | 59 | 1 | 8 | PASS | - |
-| [berita/keunggulan-kaca-tempered.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/keunggulan-kaca-tempered.html) | Apa Keunggulan Kaca Tempered dan Laminated? - Kaca.co.id | 56 | 1 | 8 | REVIEW | `duplicate_title` |
+| [berita/keunggulan-kaca-tempered.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/keunggulan-kaca-tempered.html) | Keunggulan Kaca Tempered dan Laminated - Kaca.co.id | 51 | 1 | 8 | PASS | - |
 | [berita/keunggulan-kolam-renang-kaca.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/keunggulan-kolam-renang-kaca.html) | Beberapa Keunggulan Dari Kolam Renang Kaca - Kaca.co.id | 55 | 1 | 8 | PASS | - |
 | [berita/keunggulan-skylight-yang-terbuat-dari-kaca.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/keunggulan-skylight-yang-terbuat-dari-kaca.html) | Skylight yang Terbuat dari Kaca Lebih Banyak Disukai! Mengapa? - Kaca.co.id | 75 | 1 | 8 | REVIEW | `too_long` |
 | [berita/keunggulan-utama-kaca-tempered.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/keunggulan-utama-kaca-tempered.html) | Keunggulan Utama Kaca Tempered Yang Perlu Anda Ketahui - Kaca.co.id | 67 | 1 | 8 | REVIEW | `too_long` |
@@ -203,9 +203,9 @@
 | [berita/menghindari-perampokan-dengan-kaca.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/menghindari-perampokan-dengan-kaca.html) | Menghindari Perampokan Menggunakan Kaca Laminated - Kaca.co.id | 62 | 1 | 8 | REVIEW | `too_long` |
 | [berita/merawat-kaca-kanopi.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/merawat-kaca-kanopi.html) | Cara Merawat Kaca Kanopi Agar Tahan Lama - Kaca.co.id | 53 | 1 | 8 | PASS | - |
 | [berita/mitos-atau-fakta-kaca-privasi-dapat-memblokir-sinar-uv.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/mitos-atau-fakta-kaca-privasi-dapat-memblokir-sinar-uv.html) | Mitos atau Fakta, Kaca Privasi Dapat Memblokir Sinar UV? - Kaca.co.id | 69 | 1 | 8 | REVIEW | `too_long` |
-| [berita/page/2/index.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/page/2/index.html) | Berita - Kaca.co.id | 19 | 1 | 10 | REVIEW | `too_short`, `duplicate_title` |
-| [berita/page/3/index.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/page/3/index.html) | Berita - Kaca.co.id | 19 | 1 | 10 | REVIEW | `too_short`, `duplicate_title` |
-| [berita/page/4/index.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/page/4/index.html) | Berita - Kaca.co.id | 19 | 1 | 10 | REVIEW | `too_short`, `duplicate_title` |
+| [berita/page/2/index.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/page/2/index.html) | Berita - Halaman 2 - Kaca.co.id | 31 | 1 | 10 | PASS | - |
+| [berita/page/3/index.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/page/3/index.html) | Berita - Halaman 3 - Kaca.co.id | 31 | 1 | 10 | PASS | - |
+| [berita/page/4/index.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/page/4/index.html) | Berita - Halaman 4 - Kaca.co.id | 31 | 1 | 10 | PASS | - |
 | [berita/panduan-memilih-kaca-untuk-lemari.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/panduan-memilih-kaca-untuk-lemari.html) | Panduan Memilih Kaca Untuk Lemari Pakaian yang Harus Anda Baca - Kaca.co.id | 75 | 1 | 8 | REVIEW | `too_long` |
 | [berita/panduan-memilih-material-untuk-pintu-kaca-aluminium.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/panduan-memilih-material-untuk-pintu-kaca-aluminium.html) | Panduan Memilih Material Untuk Pintu Kaca Aluminium - Kaca.co.id | 64 | 1 | 8 | REVIEW | `too_long` |
 | [berita/pemasangan-kaca-untuk-ruko-bisnis.html](https://github.com/cfpages-admfiresafety/kaca.co.id/blob/main/berita/pemasangan-kaca-untuk-ruko-bisnis.html) | Pemasangan Kaca Yang Tepat Untuk Ruko Bisnis Anda - Kaca.co.id | 62 | 1 | 8 | REVIEW | `too_long` |
