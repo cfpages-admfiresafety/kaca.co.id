@@ -86,4 +86,28 @@ jobs:
               print('postcondition failed: '+art,file=sys.stderr);sys.exit(1)
           print('applied='+str(len(changes)))
           PY
-# DUP_FIX_JOB_D
+      - name: Guard changed paths
+        if: env.APPLY == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import os,subprocess,sys
+          a={x.strip() for x in open(os.environ['RUNNER_TEMP']+'/duplicate-title-manifest.txt') if x.strip()}
+          c=set(subprocess.check_output(['git','diff','--name-only'],text=True).splitlines())
+          e=sorted(c-a)
+          if e:print('Unexpected changed paths: '+', '.join(e));sys.exit(1)
+          print('changed_paths='+str(len(c)))
+          PY
+      - name: Commit applied fixes
+        if: env.APPLY == 'true' && env.COMMIT == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          while IFS= read -r p; do git add -f -- "$p"; done < "$RUNNER_TEMP/duplicate-title-manifest.txt"
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "fix: differentiate duplicate page titles"
+          git push origin "HEAD:$GITHUB_REF_NAME"
+
