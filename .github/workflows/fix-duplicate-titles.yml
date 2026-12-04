@@ -34,4 +34,23 @@ jobs:
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           fetch-depth: 1
-# DUP_FIX_JOB_A
+      - name: Audit and optionally apply duplicate title fix
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import codecs,json,os,stat,sys,tempfile
+          from pathlib import Path
+          OLD='Berita - Kaca.co.id'
+          PAGINATION={
+            'berita/page/2/index.html':'Berita - Halaman 2 - Kaca.co.id',
+            'berita/page/3/index.html':'Berita - Halaman 3 - Kaca.co.id',
+            'berita/page/4/index.html':'Berita - Halaman 4 - Kaca.co.id'
+          }
+          REPS={
+            '<title>Apa Keunggulan Kaca Tempered dan Laminated? - Kaca.co.id</title>':'<title>Keunggulan Kaca Tempered dan Laminated - Kaca.co.id</title>',
+            '<h1 class="entry-title" itemprop="headline">Apa Keunggulan Kaca Tempered dan Laminated?</h1>':'<h1 class="entry-title" itemprop="headline">Keunggulan Kaca Tempered dan Laminated</h1>',
+            '<meta property="og:title" content="Apa Keunggulan Kaca Tempered dan Laminated?">':'<meta property="og:title" content="Keunggulan Kaca Tempered dan Laminated">',
+            '<meta name="twitter:title" content="Apa Keunggulan Kaca Tempered dan Laminated?">':'<meta name="twitter:title" content="Keunggulan Kaca Tempered dan Laminated">'
+          }
+# DUP_FIX_JOB_B
