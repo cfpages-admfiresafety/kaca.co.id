@@ -1,0 +1,67 @@
+{
+  "site": "sc-domain:kaca.co.id",
+  "checked": "2026-12-08T02:42:25Z",
+  "source": "gog-url-inspection",
+  "urls": {
+    "https://kaca.co.id/berita/": {
+      "raw_exit": 0,
+      "state": "Submitted and indexed"
+    },
+    "https://kaca.co.id/berita/page/2/": {
+      "raw_exit": 0,
+      "state": "URL is unknown to Google"
+    },
+    "https://kaca.co.id/berita/page/3/": {
+      "raw_exit": 0,
+      "state": "Crawled - currently not indexed"
+    },
+    "https://kaca.co.id/berita/page/4/": {
+      "raw_exit": 0,
+      "state": "Crawled - currently not indexed"
+    },
+    "https://kaca.co.id/curtain-wall-bandung": {
+      "raw_exit": 0,
+      "state": "URL is unknown to Google"
+    },
+    "https://kaca.co.id/curtain-wall-banjar": {
+      "raw_exit": 0,
+      "state": "Page with redirect"
+    },
+    "https://kaca.co.id/curtain-wall-bekasi": {
+      "raw_exit": 0,
+      "state": "URL is unknown to Google"
+    },
+    "https://kaca.co.id/curtain-wall-bintaro": {
+      "raw_exit": 0,
+      "state": "URL is unknown to Google"
+    },
+    "https://kaca.co.id/curtain-wall-bogor": {
+      "raw_exit": 0,
+      "state": "URL is unknown to Google"
+    },
+    "https://kaca.co.id/curtain-wall-cianjur": {
+      "raw_exit": 0,
+      "state": "URL is unknown to Google"
+    },
+    "https://kaca.co.id/curtain-wall-cikampek": {
+      "raw_exit": 0,
+      "state": "URL is unknown to Google"
+    },
+    "https://kaca.co.id/curtain-wall-cikarang": {
+      "raw_exit": 0,
+      "state": "Page with redirect"
+    },
+    "https://kaca.co.id/curtain-wall-cilegon": {
+      "raw_exit": 0,
+      "state": "Page with redirect"
+    },
+    "https://kaca.co.id/curtain-wall-cileungsi": {
+      "raw_exit": 0,
+      "state": "URL is unknown to Google"
+    },
+    "https://kaca.co.id/curtain-wall-cimahi": {
+      "raw_exit": 0,
+      "state": "URL is unknown to Google"
+    }
+  }
+}
