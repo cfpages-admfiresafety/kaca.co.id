@@ -1,0 +1,118 @@
+{
+  "site": "https://kaca.co.id",
+  "generated": "2026-12-08T02:43:41Z",
+  "items": [
+    {
+      "url": "https://kaca.co.id/berita/page/2/",
+      "state": "URL is unknown to Google",
+      "bucket": "UNKNOWN",
+      "route": "submit via sitemap + internal links, then re-check",
+      "owner": "index-assurance + internal-linking",
+      "severity": "medium"
+    },
+    {
+      "url": "https://kaca.co.id/berita/page/3/",
+      "state": "Crawled - currently not indexed",
+      "bucket": "CRAWLED_NOT_INDEXED",
+      "route": "differentiate content, add internal links, build crawl authority",
+      "owner": "programmatic-seo + internal-linking",
+      "severity": "high"
+    },
+    {
+      "url": "https://kaca.co.id/berita/page/4/",
+      "state": "Crawled - currently not indexed",
+      "bucket": "CRAWLED_NOT_INDEXED",
+      "route": "differentiate content, add internal links, build crawl authority",
+      "owner": "programmatic-seo + internal-linking",
+      "severity": "high"
+    },
+    {
+      "url": "https://kaca.co.id/curtain-wall-bandung",
+      "state": "URL is unknown to Google",
+      "bucket": "UNKNOWN",
+      "route": "submit via sitemap + internal links, then re-check",
+      "owner": "index-assurance + internal-linking",
+      "severity": "medium"
+    },
+    {
+      "url": "https://kaca.co.id/curtain-wall-banjar",
+      "state": "Page with redirect",
+      "bucket": "REDIRECT",
+      "route": "point the canonical at the final URL",
+      "owner": "html-canonical-tag-normalization",
+      "severity": "medium"
+    },
+    {
+      "url": "https://kaca.co.id/curtain-wall-bekasi",
+      "state": "URL is unknown to Google",
+      "bucket": "UNKNOWN",
+      "route": "submit via sitemap + internal links, then re-check",
+      "owner": "index-assurance + internal-linking",
+      "severity": "medium"
+    },
+    {
+      "url": "https://kaca.co.id/curtain-wall-bintaro",
+      "state": "URL is unknown to Google",
+      "bucket": "UNKNOWN",
+      "route": "submit via sitemap + internal links, then re-check",
+      "owner": "index-assurance + internal-linking",
+      "severity": "medium"
+    },
+    {
+      "url": "https://kaca.co.id/curtain-wall-bogor",
+      "state": "URL is unknown to Google",
+      "bucket": "UNKNOWN",
+      "route": "submit via sitemap + internal links, then re-check",
+      "owner": "index-assurance + internal-linking",
+      "severity": "medium"
+    },
+    {
+      "url": "https://kaca.co.id/curtain-wall-cianjur",
+      "state": "URL is unknown to Google",
+      "bucket": "UNKNOWN",
+      "route": "submit via sitemap + internal links, then re-check",
+      "owner": "index-assurance + internal-linking",
+      "severity": "medium"
+    },
+    {
+      "url": "https://kaca.co.id/curtain-wall-cikampek",
+      "state": "URL is unknown to Google",
+      "bucket": "UNKNOWN",
+      "route": "submit via sitemap + internal links, then re-check",
+      "owner": "index-assurance + internal-linking",
+      "severity": "medium"
+    },
+    {
+      "url": "https://kaca.co.id/curtain-wall-cikarang",
+      "state": "Page with redirect",
+      "bucket": "REDIRECT",
+      "route": "point the canonical at the final URL",
+      "owner": "html-canonical-tag-normalization",
+      "severity": "medium"
+    },
+    {
+      "url": "https://kaca.co.id/curtain-wall-cilegon",
+      "state": "Page with redirect",
+      "bucket": "REDIRECT",
+      "route": "point the canonical at the final URL",
+      "owner": "html-canonical-tag-normalization",
+      "severity": "medium"
+    },
+    {
+      "url": "https://kaca.co.id/curtain-wall-cileungsi",
+      "state": "URL is unknown to Google",
+      "bucket": "UNKNOWN",
+      "route": "submit via sitemap + internal links, then re-check",
+      "owner": "index-assurance + internal-linking",
+      "severity": "medium"
+    },
+    {
+      "url": "https://kaca.co.id/curtain-wall-cimahi",
+      "state": "URL is unknown to Google",
+      "bucket": "UNKNOWN",
+      "route": "submit via sitemap + internal links, then re-check",
+      "owner": "index-assurance + internal-linking",
+      "severity": "medium"
+    }
+  ]
+}
