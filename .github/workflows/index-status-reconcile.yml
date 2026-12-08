@@ -1,0 +1,97 @@
+name: Index Status Reconcile
+
+on:
+  workflow_dispatch:
+    inputs:
+      base_url:
+        description: 'Live HTTPS origin of the property'
+        required: true
+        default: ''
+        type: string
+      coverage_path:
+        description: 'Repo-relative coverage JSON (produced by the gog C1 driver or a prior CI run)'
+        required: true
+        default: 'reports/index-coverage.json'
+        type: string
+      report_path:
+        description: 'Relative Markdown report path'
+        required: true
+        default: 'reports/index-status.md'
+        type: string
+      queue_path:
+        description: 'Relative remediation queue path'
+        required: true
+        default: 'reports/remediation.json'
+        type: string
+      commit_report:
+        description: 'Commit the report, queue, and updated ledger'
+        required: true
+        default: true
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: index-status-reconcile-${{ github.repository }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+      BASE_URL: ${{ inputs.base_url }}
+      COVERAGE_PATH: ${{ inputs.coverage_path }}
+      REPORT_PATH: ${{ inputs.report_path }}
+      QUEUE_PATH: ${{ inputs.queue_path }}
+      COMMIT_REPORT: ${{ inputs.commit_report }}
+      BRANCH_NAME: ${{ github.ref_name }}
+      LEDGER_PATH: ${{ github.workspace }}/data/index-ledger.json
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.11'
+
+      - name: Validate companion engine
+        run: python .github/scripts/index_status_reconcile.py verify
+
+      - name: Run companion regression tests
+        run: python .github/scripts/test_index_status_reconcile.py
+
+      - name: Reconcile coverage into a remediation queue
+        run: |
+          set -euo pipefail
+          if [ ! -f "$COVERAGE_PATH" ]; then
+            echo "Coverage file $COVERAGE_PATH not found; nothing to reconcile."; exit 0
+          fi
+          python .github/scripts/index_status_reconcile.py reconcile \
+            --coverage "$COVERAGE_PATH" \
+            --ledger "$LEDGER_PATH" \
+            --queue-out "$QUEUE_PATH" \
+            --report "$REPORT_PATH" \
+            --site "$BASE_URL"
+
+      - name: Publish job summary
+        run: |
+          set -euo pipefail
+          if [ -f "$REPORT_PATH" ]; then sed -n '1,16p' "$REPORT_PATH" >> "$GITHUB_STEP_SUMMARY"; fi
+
+      - name: Commit report, queue, and ledger
+        run: |
+          set -euo pipefail
+          if [ "$COMMIT_REPORT" != "true" ]; then echo "Commit disabled."; exit 0; fi
+          git add -f -- "$REPORT_PATH" "$QUEUE_PATH" data/index-ledger.json
+          if git diff --cached --quiet; then echo "No change; skipping commit."; exit 0; fi
+          git diff --cached --check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: index status reconcile"
+          git push origin "HEAD:$BRANCH_NAME"

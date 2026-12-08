@@ -1,0 +1,141 @@
+name: Index Assurance Accelerator
+
+on:
+  workflow_dispatch:
+    inputs:
+      base_url:
+        description: 'Live HTTPS origin (example: https://kaca.co.id)'
+        required: true
+        default: ''
+        type: string
+      mode:
+        description: 'Submission mode'
+        required: true
+        default: submit
+        type: choice
+        options:
+          - submit
+          - reinforce
+          - paid
+      engines:
+        description: 'Comma-separated IndexNow engines'
+        required: true
+        default: 'indexnow,bing'
+        type: string
+      purge:
+        description: 'Purge Cloudflare cache for submitted URLs'
+        required: true
+        default: true
+        type: boolean
+      apply:
+        description: 'false = dry-run (default); true = submit'
+        required: true
+        default: false
+        type: boolean
+      expected_urls:
+        description: 'Exact expected submission count (required when apply=true)'
+        required: false
+        default: '0'
+        type: string
+      worthy_path:
+        description: 'Repo-relative worthy.json from the audit workflow'
+        required: true
+        default: 'reports/worthy.json'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: index-accelerator-${{ github.repository }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  accelerate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+      BASE_URL: ${{ inputs.base_url }}
+      MODE: ${{ inputs.mode }}
+      ENGINES: ${{ inputs.engines }}
+      PURGE: ${{ inputs.purge }}
+      APPLY: ${{ inputs.apply }}
+      EXPECTED_URLS: ${{ inputs.expected_urls }}
+      WORTHY_PATH: ${{ inputs.worthy_path }}
+      BRANCH_NAME: ${{ github.ref_name }}
+      LEDGER_PATH: ${{ github.workspace }}/data/index-ledger.json
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.11'
+
+      - name: Validate companion engine
+        run: python .github/scripts/index_accelerator.py --help
+
+      - name: Run companion regression tests
+        run: python .github/scripts/test_index_accelerator.py
+
+      - name: Verify ledger integrity
+        run: |
+          set -euo pipefail
+          if [ -f "$LEDGER_PATH" ]; then
+            python .github/scripts/index_accelerator.py verify --ledger "$LEDGER_PATH"
+          else
+            echo "No ledger yet; will be created on apply."
+          fi
+
+      - name: Plan submissions
+        run: |
+          set -euo pipefail
+          python .github/scripts/index_accelerator.py plan \
+            --worthy "$WORTHY_PATH" --site "$BASE_URL" --mode "$MODE"
+
+      - name: Apply submissions (gated)
+        env:
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ZONE_ID: ${{ secrets.CLOUDFLARE_ZONE_ID }}
+        run: |
+          set -euo pipefail
+          if [ "$APPLY" != "true" ]; then
+            echo "Dry-run only (apply=false)."
+            exit 0
+          fi
+          if [ "$EXPECTED_URLS" = "0" ]; then
+            echo "expected_urls must be set when apply=true"; exit 1
+          fi
+          PURGE_FLAG=""
+          if [ "$PURGE" = "true" ] && [ -n "${CLOUDFLARE_API_TOKEN:-}" ] && [ -n "${CLOUDFLARE_ZONE_ID:-}" ]; then
+            PURGE_FLAG="--purge --cf-token $CLOUDFLARE_API_TOKEN --cf-zone $CLOUDFLARE_ZONE_ID"
+          fi
+          python .github/scripts/index_accelerator.py apply \
+            --worthy "$WORTHY_PATH" --site "$BASE_URL" --mode "$MODE" \
+            --engines "$ENGINES" --indexnow-key "$INDEXNOW_KEY" \
+            --expected-changes "$EXPECTED_URLS" \
+            --ledger "$LEDGER_PATH" --report "reports/index-submission.md" \
+            $PURGE_FLAG
+
+      - name: Commit ledger and report
+        run: |
+          set -euo pipefail
+          if [ "$APPLY" != "true" ]; then
+            echo "Nothing to commit on dry-run."
+            exit 0
+          fi
+          git add -f -- data/index-ledger.json reports/index-submission.md
+          if git diff --cached --quiet; then
+            echo "No change; skipping commit."
+            exit 0
+          fi
+          git diff --cached --check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: index assurance ledger update"
+          git push origin "HEAD:$BRANCH_NAME"
