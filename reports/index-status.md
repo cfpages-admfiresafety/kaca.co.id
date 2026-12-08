@@ -18,17 +18,17 @@
 
 | URL | State | Route | Owner | Severity |
 |---|---|---|---|---|
-| `https://kaca.co.id/berita/page/3/` | Crawled - currently not indexed | differentiate content, add internal links, build crawl authority | programmatic-seo + internal-linking | high |
-| `https://kaca.co.id/berita/page/4/` | Crawled - currently not indexed | differentiate content, add internal links, build crawl authority | programmatic-seo + internal-linking | high |
-| `https://kaca.co.id/berita/page/2/` | URL is unknown to Google | submit via sitemap + internal links, then re-check | index-assurance + internal-linking | medium |
-| `https://kaca.co.id/curtain-wall-bandung` | URL is unknown to Google | submit via sitemap + internal links, then re-check | index-assurance + internal-linking | medium |
-| `https://kaca.co.id/curtain-wall-banjar` | Page with redirect | point the canonical at the final URL | html-canonical-tag-normalization | medium |
-| `https://kaca.co.id/curtain-wall-bekasi` | URL is unknown to Google | submit via sitemap + internal links, then re-check | index-assurance + internal-linking | medium |
-| `https://kaca.co.id/curtain-wall-bintaro` | URL is unknown to Google | submit via sitemap + internal links, then re-check | index-assurance + internal-linking | medium |
-| `https://kaca.co.id/curtain-wall-bogor` | URL is unknown to Google | submit via sitemap + internal links, then re-check | index-assurance + internal-linking | medium |
-| `https://kaca.co.id/curtain-wall-cianjur` | URL is unknown to Google | submit via sitemap + internal links, then re-check | index-assurance + internal-linking | medium |
-| `https://kaca.co.id/curtain-wall-cikampek` | URL is unknown to Google | submit via sitemap + internal links, then re-check | index-assurance + internal-linking | medium |
-| `https://kaca.co.id/curtain-wall-cikarang` | Page with redirect | point the canonical at the final URL | html-canonical-tag-normalization | medium |
-| `https://kaca.co.id/curtain-wall-cilegon` | Page with redirect | point the canonical at the final URL | html-canonical-tag-normalization | medium |
-| `https://kaca.co.id/curtain-wall-cileungsi` | URL is unknown to Google | submit via sitemap + internal links, then re-check | index-assurance + internal-linking | medium |
-| `https://kaca.co.id/curtain-wall-cimahi` | URL is unknown to Google | submit via sitemap + internal links, then re-check | index-assurance + internal-linking | medium |
+| `/berita/page/3/` | Crawled - currently not indexed | differentiate content, add internal links, build crawl authority | programmatic-seo + internal-linking | high |
+| `/berita/page/4/` | Crawled - currently not indexed | differentiate content, add internal links, build crawl authority | programmatic-seo + internal-linking | high |
+| `/berita/page/2/` | URL is unknown to Google | submit via sitemap + internal links, then re-check | index-assurance + internal-linking | medium |
+| `/curtain-wall-bandung` | URL is unknown to Google | submit via sitemap + internal links, then re-check | index-assurance + internal-linking | medium |
+| `/curtain-wall-banjar` | Page with redirect | point the canonical at the final URL | html-canonical-tag-normalization | medium |
+| `/curtain-wall-bekasi` | URL is unknown to Google | submit via sitemap + internal links, then re-check | index-assurance + internal-linking | medium |
+| `/curtain-wall-bintaro` | URL is unknown to Google | submit via sitemap + internal links, then re-check | index-assurance + internal-linking | medium |
+| `/curtain-wall-bogor` | URL is unknown to Google | submit via sitemap + internal links, then re-check | index-assurance + internal-linking | medium |
+| `/curtain-wall-cianjur` | URL is unknown to Google | submit via sitemap + internal links, then re-check | index-assurance + internal-linking | medium |
+| `/curtain-wall-cikampek` | URL is unknown to Google | submit via sitemap + internal links, then re-check | index-assurance + internal-linking | medium |
+| `/curtain-wall-cikarang` | Page with redirect | point the canonical at the final URL | html-canonical-tag-normalization | medium |
+| `/curtain-wall-cilegon` | Page with redirect | point the canonical at the final URL | html-canonical-tag-normalization | medium |
+| `/curtain-wall-cileungsi` | URL is unknown to Google | submit via sitemap + internal links, then re-check | index-assurance + internal-linking | medium |
+| `/curtain-wall-cimahi` | URL is unknown to Google | submit via sitemap + internal links, then re-check | index-assurance + internal-linking | medium |

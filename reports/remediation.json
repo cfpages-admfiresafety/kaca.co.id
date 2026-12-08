@@ -1,9 +1,9 @@
 {
   "site": "https://kaca.co.id",
-  "generated": "2026-12-08T02:43:41Z",
+  "generated": "2026-12-08T02:44:45Z",
   "items": [
     {
-      "url": "https://kaca.co.id/berita/page/2/",
+      "url": "/berita/page/2/",
       "state": "URL is unknown to Google",
       "bucket": "UNKNOWN",
       "route": "submit via sitemap + internal links, then re-check",
@@ -11,7 +11,7 @@
       "severity": "medium"
     },
     {
-      "url": "https://kaca.co.id/berita/page/3/",
+      "url": "/berita/page/3/",
       "state": "Crawled - currently not indexed",
       "bucket": "CRAWLED_NOT_INDEXED",
       "route": "differentiate content, add internal links, build crawl authority",
@@ -19,7 +19,7 @@
       "severity": "high"
     },
     {
-      "url": "https://kaca.co.id/berita/page/4/",
+      "url": "/berita/page/4/",
       "state": "Crawled - currently not indexed",
       "bucket": "CRAWLED_NOT_INDEXED",
       "route": "differentiate content, add internal links, build crawl authority",
@@ -27,7 +27,7 @@
       "severity": "high"
     },
     {
-      "url": "https://kaca.co.id/curtain-wall-bandung",
+      "url": "/curtain-wall-bandung",
       "state": "URL is unknown to Google",
       "bucket": "UNKNOWN",
       "route": "submit via sitemap + internal links, then re-check",
@@ -35,7 +35,7 @@
       "severity": "medium"
     },
     {
-      "url": "https://kaca.co.id/curtain-wall-banjar",
+      "url": "/curtain-wall-banjar",
       "state": "Page with redirect",
       "bucket": "REDIRECT",
       "route": "point the canonical at the final URL",
@@ -43,7 +43,7 @@
       "severity": "medium"
     },
     {
-      "url": "https://kaca.co.id/curtain-wall-bekasi",
+      "url": "/curtain-wall-bekasi",
       "state": "URL is unknown to Google",
       "bucket": "UNKNOWN",
       "route": "submit via sitemap + internal links, then re-check",
@@ -51,7 +51,7 @@
       "severity": "medium"
     },
     {
-      "url": "https://kaca.co.id/curtain-wall-bintaro",
+      "url": "/curtain-wall-bintaro",
       "state": "URL is unknown to Google",
       "bucket": "UNKNOWN",
       "route": "submit via sitemap + internal links, then re-check",
@@ -59,7 +59,7 @@
       "severity": "medium"
     },
     {
-      "url": "https://kaca.co.id/curtain-wall-bogor",
+      "url": "/curtain-wall-bogor",
       "state": "URL is unknown to Google",
       "bucket": "UNKNOWN",
       "route": "submit via sitemap + internal links, then re-check",
@@ -67,7 +67,7 @@
       "severity": "medium"
     },
     {
-      "url": "https://kaca.co.id/curtain-wall-cianjur",
+      "url": "/curtain-wall-cianjur",
       "state": "URL is unknown to Google",
       "bucket": "UNKNOWN",
       "route": "submit via sitemap + internal links, then re-check",
@@ -75,7 +75,7 @@
       "severity": "medium"
     },
     {
-      "url": "https://kaca.co.id/curtain-wall-cikampek",
+      "url": "/curtain-wall-cikampek",
       "state": "URL is unknown to Google",
       "bucket": "UNKNOWN",
       "route": "submit via sitemap + internal links, then re-check",
@@ -83,7 +83,7 @@
       "severity": "medium"
     },
     {
-      "url": "https://kaca.co.id/curtain-wall-cikarang",
+      "url": "/curtain-wall-cikarang",
       "state": "Page with redirect",
       "bucket": "REDIRECT",
       "route": "point the canonical at the final URL",
@@ -91,7 +91,7 @@
       "severity": "medium"
     },
     {
-      "url": "https://kaca.co.id/curtain-wall-cilegon",
+      "url": "/curtain-wall-cilegon",
       "state": "Page with redirect",
       "bucket": "REDIRECT",
       "route": "point the canonical at the final URL",
@@ -99,7 +99,7 @@
       "severity": "medium"
     },
     {
-      "url": "https://kaca.co.id/curtain-wall-cileungsi",
+      "url": "/curtain-wall-cileungsi",
       "state": "URL is unknown to Google",
       "bucket": "UNKNOWN",
       "route": "submit via sitemap + internal links, then re-check",
@@ -107,7 +107,7 @@
       "severity": "medium"
     },
     {
-      "url": "https://kaca.co.id/curtain-wall-cimahi",
+      "url": "/curtain-wall-cimahi",
       "state": "URL is unknown to Google",
       "bucket": "UNKNOWN",
       "route": "submit via sitemap + internal links, then re-check",

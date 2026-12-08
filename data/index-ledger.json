@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T02:43:41Z",
+  "generated": "2026-12-08T02:44:45Z",
   "schema": "index-ledger/v1",
   "site": "https://kaca.co.id",
   "urls": {
@@ -9,6 +9,11 @@
         "bing"
       ],
       "attempts": 2,
+      "coverage": {
+        "bucket": "INDEXED",
+        "checked": "2026-12-08T02:42:25Z",
+        "state": "Submitted and indexed"
+      },
       "first_seen": "2026-12-08T02:21:26Z",
       "submitted": {
         "bing": "2026-12-08T02:24:14Z",
@@ -21,6 +26,11 @@
         "bing"
       ],
       "attempts": 2,
+      "coverage": {
+        "bucket": "UNKNOWN",
+        "checked": "2026-12-08T02:42:25Z",
+        "state": "URL is unknown to Google"
+      },
       "first_seen": "2026-12-08T02:21:26Z",
       "submitted": {
         "bing": "2026-12-08T02:24:14Z",
@@ -33,6 +43,11 @@
         "bing"
       ],
       "attempts": 2,
+      "coverage": {
+        "bucket": "CRAWLED_NOT_INDEXED",
+        "checked": "2026-12-08T02:42:25Z",
+        "state": "Crawled - currently not indexed"
+      },
       "first_seen": "2026-12-08T02:21:26Z",
       "submitted": {
         "bing": "2026-12-08T02:24:14Z",
@@ -45,6 +60,11 @@
         "bing"
       ],
       "attempts": 2,
+      "coverage": {
+        "bucket": "CRAWLED_NOT_INDEXED",
+        "checked": "2026-12-08T02:42:25Z",
+        "state": "Crawled - currently not indexed"
+      },
       "first_seen": "2026-12-08T02:21:26Z",
       "submitted": {
         "bing": "2026-12-08T02:24:14Z",
@@ -57,6 +77,11 @@
         "bing"
       ],
       "attempts": 2,
+      "coverage": {
+        "bucket": "UNKNOWN",
+        "checked": "2026-12-08T02:42:25Z",
+        "state": "URL is unknown to Google"
+      },
       "first_seen": "2026-12-08T02:21:26Z",
       "submitted": {
         "bing": "2026-12-08T02:24:14Z",
@@ -69,6 +94,11 @@
         "bing"
       ],
       "attempts": 2,
+      "coverage": {
+        "bucket": "REDIRECT",
+        "checked": "2026-12-08T02:42:25Z",
+        "state": "Page with redirect"
+      },
       "first_seen": "2026-12-08T02:21:26Z",
       "submitted": {
         "bing": "2026-12-08T02:24:14Z",
@@ -81,6 +111,11 @@
         "bing"
       ],
       "attempts": 2,
+      "coverage": {
+        "bucket": "UNKNOWN",
+        "checked": "2026-12-08T02:42:25Z",
+        "state": "URL is unknown to Google"
+      },
       "first_seen": "2026-12-08T02:21:26Z",
       "submitted": {
         "bing": "2026-12-08T02:24:14Z",
@@ -93,6 +128,11 @@
         "bing"
       ],
       "attempts": 2,
+      "coverage": {
+        "bucket": "UNKNOWN",
+        "checked": "2026-12-08T02:42:25Z",
+        "state": "URL is unknown to Google"
+      },
       "first_seen": "2026-12-08T02:21:26Z",
       "submitted": {
         "bing": "2026-12-08T02:24:14Z",
@@ -105,6 +145,11 @@
         "bing"
       ],
       "attempts": 2,
+      "coverage": {
+        "bucket": "UNKNOWN",
+        "checked": "2026-12-08T02:42:25Z",
+        "state": "URL is unknown to Google"
+      },
       "first_seen": "2026-12-08T02:21:26Z",
       "submitted": {
         "bing": "2026-12-08T02:24:14Z",
@@ -117,6 +162,11 @@
         "bing"
       ],
       "attempts": 2,
+      "coverage": {
+        "bucket": "UNKNOWN",
+        "checked": "2026-12-08T02:42:25Z",
+        "state": "URL is unknown to Google"
+      },
       "first_seen": "2026-12-08T02:21:26Z",
       "submitted": {
         "bing": "2026-12-08T02:24:14Z",
@@ -129,6 +179,11 @@
         "bing"
       ],
       "attempts": 2,
+      "coverage": {
+        "bucket": "UNKNOWN",
+        "checked": "2026-12-08T02:42:25Z",
+        "state": "URL is unknown to Google"
+      },
       "first_seen": "2026-12-08T02:21:26Z",
       "submitted": {
         "bing": "2026-12-08T02:24:14Z",
@@ -141,6 +196,11 @@
         "bing"
       ],
       "attempts": 2,
+      "coverage": {
+        "bucket": "REDIRECT",
+        "checked": "2026-12-08T02:42:25Z",
+        "state": "Page with redirect"
+      },
       "first_seen": "2026-12-08T02:21:26Z",
       "submitted": {
         "bing": "2026-12-08T02:24:14Z",
@@ -153,6 +213,11 @@
         "bing"
       ],
       "attempts": 2,
+      "coverage": {
+        "bucket": "REDIRECT",
+        "checked": "2026-12-08T02:42:25Z",
+        "state": "Page with redirect"
+      },
       "first_seen": "2026-12-08T02:21:26Z",
       "submitted": {
         "bing": "2026-12-08T02:24:14Z",
@@ -165,6 +230,11 @@
         "bing"
       ],
       "attempts": 2,
+      "coverage": {
+        "bucket": "UNKNOWN",
+        "checked": "2026-12-08T02:42:25Z",
+        "state": "URL is unknown to Google"
+      },
       "first_seen": "2026-12-08T02:21:26Z",
       "submitted": {
         "bing": "2026-12-08T02:24:14Z",
@@ -177,6 +247,11 @@
         "bing"
       ],
       "attempts": 2,
+      "coverage": {
+        "bucket": "UNKNOWN",
+        "checked": "2026-12-08T02:42:25Z",
+        "state": "URL is unknown to Google"
+      },
       "first_seen": "2026-12-08T02:21:26Z",
       "submitted": {
         "bing": "2026-12-08T02:24:14Z",
