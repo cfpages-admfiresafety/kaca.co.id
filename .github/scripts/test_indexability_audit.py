@@ -154,14 +154,24 @@ class GraphAndEvalTest(unittest.TestCase):
         self.site()
         worthy = self.root / "worthy.json"
         report = self.root / "reports" / "indexability.md"
+        csv_out = self.root / "reports" / "indexability.csv"
         rc = ia.main([
             "audit", "--root", str(self.root), "--base-url", "https://kaca.co.id",
-            "--worthy-out", str(worthy), "--report", str(report), "--today", TODAY, "--allow-untracked",
+            "--worthy-out", str(worthy), "--report", str(report), "--csv", str(csv_out),
+            "--today", TODAY, "--allow-untracked",
         ])
         self.assertEqual(rc, 0)
         data = json.loads(worthy.read_text(encoding="utf-8"))
         self.assertIsInstance(data["urls"], list)
         self.assertIn("# Indexability Audit", report.read_text(encoding="utf-8"))
+
+    def test_csv_uses_lf_only(self):
+        self.site()
+        csv_out = self.root / "reports" / "indexability.csv"
+        rc = ia.main(["audit", "--root", str(self.root), "--base-url", "https://kaca.co.id", "--csv", str(csv_out), "--today", TODAY, "--allow-untracked"])
+        self.assertEqual(rc, 0)
+        raw = csv_out.read_bytes()
+        self.assertNotIn(b"\r", raw)
 
 
 if __name__ == "__main__":

@@ -686,7 +686,7 @@ def run(args: argparse.Namespace) -> int:
         csv_path = Path(args.csv_out)
         csv_path.parent.mkdir(parents=True, exist_ok=True)
         with csv_path.open("w", newline="", encoding="utf-8") as fh:
-            w = csv.writer(fh)
+            w = csv.writer(fh, lineterminator="\n")
             w.writerow(["url", "rel", "score", "verdict", "failing"])
             for url in sorted(results):
                 r = results[url]
