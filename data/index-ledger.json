@@ -1,0 +1,3037 @@
+{
+  "generated": "2026-12-08T02:21:27Z",
+  "schema": "index-ledger/v1",
+  "site": "https://kaca.co.id",
+  "urls": {
+    "/berita/": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/berita/page/2/": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/berita/page/3/": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/berita/page/4/": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-bandung": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-banjar": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-bekasi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-bintaro": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-bogor": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-cianjur": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-cikampek": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-cikarang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-cilegon": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-cileungsi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-cimahi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-cinere": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-ciputat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-cirebon": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-depok": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-garut": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-indramayu": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-jakarta-barat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-jakarta-pusat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-jakarta-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-jakarta-timur": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-jakarta-utara": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-karawang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-kepulauan-seribu": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-kuningan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-majalengka": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-pangandaran": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-purwakarta": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-subang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-sukabumi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-sumedang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-tangerang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-tangerang-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-tanggerang-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall-tasikmalaya": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/curtain-wall/": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-bandung": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-banjar": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-bekasi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-bintaro": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-bogor": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-cianjur": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-cikampek": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-cikarang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-cilegon": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-cileungsi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-cimahi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-cinere": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-ciputat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-cirebon": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-depok": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-garut": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-indramayu": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-jakarta-barat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-jakarta-pusat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-jakarta-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-jakarta-timur": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-jakarta-utara": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-karawang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-kepulauan-seribu": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-kuningan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-majalengka": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-pangandaran": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-purwakarta": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-subang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-sukabumi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-sumedang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-tangerang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/dinding-kaca-spider-tasikmalaya": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-bandung": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-banjar": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-bekasi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-bintaro": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-bogor": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-cianjur": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-cikampek": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-cikarang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-cilegon": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-cileungsi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-cimahi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-cinere": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-ciputat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-cirebon": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-depok": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-garut": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-indramayu": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-jakarta-barat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-jakarta-pusat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-jakarta-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-jakarta-timur": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-jakarta-utara": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-karawang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-kepulauan-seribu": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-kuningan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-majalengka": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-pangandaran": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-purwakarta": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-subang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-sukabumi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-sumedang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-tangerang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-tangerang-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-tanggerang-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin-tasikmalaya": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-cermin/": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-bandung": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-banjar": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-bekasi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-bintaro": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-bogor": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-cianjur": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-cikampek": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-cikarang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-cilegon": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-cileungsi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-cimahi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-cinere": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-ciputat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-cirebon": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-depok": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-garut": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-indramayu": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-jakarta-barat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-jakarta-pusat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-jakarta-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-jakarta-timur": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-jakarta-utara": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-karawang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-kepulauan-seribu": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-kuningan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-majalengka": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-pangandaran": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-purwakarta": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-subang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-sukabumi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-sumedang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-tangerang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-tangerang-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-tanggerang-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir-tasikmalaya": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-grafir/": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-bandung": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-banjar": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-bekasi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-bintaro": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-bogor": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-cianjur": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-cikampek": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-cikarang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-cilegon": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-cileungsi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-cimahi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-cinere": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-ciputat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-cirebon": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-depok": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-garut": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-indramayu": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-jakarta-barat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-jakarta-pusat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-jakarta-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-jakarta-timur": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-jakarta-utara": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-karawang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-kepulauan-seribu": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-kuningan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-majalengka": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-pangandaran": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-purwakarta": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-subang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-sukabumi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-sumedang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-tangerang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-tangerang-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-tanggerang-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay-tasikmalaya": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-inlay/": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-bandung": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-banjar": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-bekasi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-bintaro": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-bogor": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-cianjur": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-cikampek": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-cikarang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-cilegon": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-cileungsi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-cimahi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-cinere": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-ciputat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-cirebon": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-depok": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-garut": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-indramayu": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-jakarta-barat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-jakarta-pusat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-jakarta-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-jakarta-timur": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-jakarta-utara": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-karawang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-kepulauan-seribu": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-kuningan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-majalengka": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-pangandaran": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-purwakarta": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-subang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-sukabumi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-sumedang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-tangerang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-tangerang-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-tanggerang-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri-tasikmalaya": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-patri/": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-bandung": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-banjar": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-bekasi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-bintaro": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-bogor": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-cianjur": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-cikampek": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-cikarang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-cilegon": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-cileungsi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-cimahi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-cinere": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-ciputat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-cirebon": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-depok": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-garut": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-indramayu": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-jakarta-barat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-jakarta-pusat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-jakarta-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-jakarta-timur": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-jakarta-utara": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-karawang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-kepulauan-seribu": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-kuningan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-majalengka": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-pangandaran": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-purwakarta": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-subang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-sukabumi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-sumedang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-tangerang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-tangerang-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-tanggerang-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider-tasikmalaya": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-spider/": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-bandung": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-banjar": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-bekasi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-bintaro": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-bogor": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-cianjur": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-cikampek": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-cikarang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-cilegon": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-cileungsi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-cimahi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-cinere": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-ciputat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-cirebon": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-depok": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-garut": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-indramayu": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-jakarta-barat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-jakarta-pusat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-jakarta-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-jakarta-timur": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-jakarta-utara": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-karawang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-kepulauan-seribu": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-kuningan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-majalengka": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-pangandaran": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-purwakarta": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-subang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-sukabumi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-sumedang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-tangerang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-tangerang-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-tanggerang-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered-tasikmalaya": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kaca-tempered/": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-bandung": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-banjar": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-bekasi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-bintaro": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-bogor": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-cianjur": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-cikampek": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-cikarang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-cilegon": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-cileungsi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-cimahi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-cinere": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-ciputat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-cirebon": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-depok": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-garut": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-indramayu": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-jakarta-barat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-jakarta-pusat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-jakarta-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-jakarta-timur": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-jakarta-utara": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-karawang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-kepulauan-seribu": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-kuningan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-majalengka": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-pangandaran": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-purwakarta": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-bandung": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-banjar": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-bekasi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-bintaro": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-bogor": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-cianjur": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-cikampek": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-cikarang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-cilegon": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-cileungsi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-cimahi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-cinere": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-ciputat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-cirebon": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-depok": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-garut": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-indramayu": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-jakarta-barat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-jakarta-pusat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-jakarta-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-jakarta-timur": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-jakarta-utara": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-karawang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-kepulauan-seribu": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-kuningan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-majalengka": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-pangandaran": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-purwakarta": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-subang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-sukabumi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-sumedang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-tangerang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider-tasikmalaya": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-spider/": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-subang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-sukabumi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-sumedang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-tangerang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-tangerang-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-tanggerang-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca-tasikmalaya": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kanopi-kaca/": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/kontak-kami/": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-bandung": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-banjar": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-bekasi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-bintaro": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-bogor": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-cianjur": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-cikampek": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-cikarang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-cilegon": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-cileungsi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-cimahi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-cinere": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-ciputat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-cirebon": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-depok": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-garut": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-indramayu": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-jakarta-barat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-jakarta-pusat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-jakarta-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-jakarta-timur": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-jakarta-utara": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-karawang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-kepulauan-seribu": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-kuningan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-majalengka": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-pangandaran": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-purwakarta": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-subang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-sukabumi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-sumedang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-tangerang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-tangerang-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-tanggerang-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca-tasikmalaya": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/partisi-kaca/": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-bandung": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-banjar": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-bekasi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-bintaro": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-bogor": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-cianjur": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-cikampek": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-cikarang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-cilegon": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-cileungsi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-cimahi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-cinere": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-ciputat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-cirebon": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-depok": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-garut": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-indramayu": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-jakarta-barat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-jakarta-pusat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-jakarta-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-jakarta-timur": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-jakarta-utara": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-karawang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-kepulauan-seribu": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-kuningan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-majalengka": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-pangandaran": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-purwakarta": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-subang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-sukabumi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-sumedang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-tangerang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-tangerang-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-tanggerang-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca-tasikmalaya": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/pintu-kaca/": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-bandung": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-banjar": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-bekasi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-bintaro": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-bogor": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-cianjur": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-cikampek": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-cikarang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-cilegon": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-cileungsi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-cimahi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-cinere": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-ciputat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-cirebon": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-depok": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-garut": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-indramayu": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-jakarta-barat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-jakarta-pusat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-jakarta-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-jakarta-timur": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-jakarta-utara": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-karawang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-kepulauan-seribu": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-kuningan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-majalengka": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-pangandaran": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-purwakarta": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-subang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-sukabumi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-sumedang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-tangerang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-tangerang-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-tanggerang-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca-tasikmalaya": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/railing-kaca/": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-bandung": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-banjar": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-bekasi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-bintaro": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-bogor": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-cianjur": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-cikampek": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-cikarang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-cilegon": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-cileungsi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-cimahi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-cinere": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-ciputat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-cirebon": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-depok": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-garut": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-indramayu": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-jakarta-barat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-jakarta-pusat": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-jakarta-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-jakarta-timur": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-jakarta-utara": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-karawang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-kepulauan-seribu": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-kuningan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-majalengka": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-pangandaran": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-purwakarta": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-subang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-sukabumi": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-sumedang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-tangerang": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-tangerang-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-tanggerang-selatan": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box-tasikmalaya": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/shower-box/": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    },
+    "/tentang-kami/": {
+      "actions": [],
+      "attempts": 1,
+      "first_seen": "2026-12-08T02:21:26Z",
+      "submitted": {}
+    }
+  }
+}
