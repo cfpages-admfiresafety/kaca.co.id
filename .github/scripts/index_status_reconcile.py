@@ -16,9 +16,18 @@ import sys
 import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import urlsplit
 
 LEDGER_SCHEMA = "index-ledger/v1"
 INDEXED_STATES = {"submitted and indexed"}
+
+
+def ledger_key(raw: str) -> str:
+    """Site-relative path so coverage keys match the audit ledger keys."""
+    if raw.startswith("http://") or raw.startswith("https://"):
+        path = urlsplit(raw).path or "/"
+        return path
+    return raw if raw.startswith("/") else "/" + raw
 
 STATE_ROUTES = [
     ("excluded by", "EXCLUDED", "strip noindex / unblock the URL", "index-assurance", "high"),
@@ -65,18 +74,19 @@ def reconcile(coverage: dict, ledger: dict) -> tuple[list[dict], list[dict], dic
     for url, info in urls.items():
         state = info.get("state", "") if isinstance(info, dict) else str(info)
         bucket, route, owner, severity, raw = normalize_state(state)
+        key = ledger_key(url)
         summary["checked"] += 1
         summary["buckets"][bucket] = summary["buckets"].get(bucket, 0) + 1
-        entry = entries.setdefault(url, {"first_seen": now_iso(), "attempts": 0, "actions": []})
+        entry = entries.setdefault(key, {"first_seen": now_iso(), "attempts": 0, "actions": []})
         prev = (entry.get("coverage") or {}).get("bucket")
         entry["coverage"] = {"state": raw, "bucket": bucket, "checked": coverage.get("checked", now_iso())}
         if bucket == "INDEXED":
             summary["indexed"] += 1
         elif bucket not in ("ALTERNATE_OK",):
             summary["problems"] += 1
-            queue.append({"url": url, "state": raw, "bucket": bucket, "route": route, "owner": owner, "severity": severity})
+            queue.append({"url": key, "state": raw, "bucket": bucket, "route": route, "owner": owner, "severity": severity})
         if prev and prev != bucket:
-            drift.append({"url": url, "from": prev, "to": bucket})
+            drift.append({"url": key, "from": prev, "to": bucket})
     ledger["generated"] = now_iso()
     return queue, drift, summary
 

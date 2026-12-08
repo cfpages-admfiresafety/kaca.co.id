@@ -44,7 +44,7 @@ class ReconcileTest(unittest.TestCase):
         ledger = {"schema": rec.LEDGER_SCHEMA, "urls": {"/a": {"first_seen": "2026-12-01T00:00:00Z", "coverage": {"bucket": "UNKNOWN"}}}}
         coverage = {"site": "https://kaca.co.id", "checked": "2026-12-08", "urls": {
             "/a": {"state": "Submitted and indexed"},
-            "/b": {"state": "Crawled - currently not indexed"},
+            "https://kaca.co.id/b": {"state": "Crawled - currently not indexed"},
             "/c": {"state": "Excluded by 'noindex' tag"},
         }}
         queue, drift, summary = rec.reconcile(coverage, ledger)
@@ -53,8 +53,14 @@ class ReconcileTest(unittest.TestCase):
         buckets = {q["url"]: q["bucket"] for q in queue}
         self.assertEqual(buckets["/b"], "CRAWLED_NOT_INDEXED")
         self.assertEqual(buckets["/c"], "EXCLUDED")
+        self.assertIn("/b", ledger["urls"])
         self.assertEqual(ledger["urls"]["/b"]["coverage"]["bucket"], "CRAWLED_NOT_INDEXED")
         self.assertEqual(drift[0]["from"], "UNKNOWN")
+
+    def test_ledger_key_normalizes_absolute(self):
+        self.assertEqual(rec.ledger_key("https://kaca.co.id/berita/"), "/berita/")
+        self.assertEqual(rec.ledger_key("/berita/"), "/berita/")
+        self.assertEqual(rec.ledger_key("berita"), "/berita")
 
     def test_report_and_main(self):
         cov = self.root / "coverage.json"
