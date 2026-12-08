@@ -106,15 +106,17 @@ class CommandTest(unittest.TestCase):
 
     def test_apply_writes_ledger_with_stub_transport(self):
         calls = []
+        payloads = []
 
         def fake_post(url, payload, headers, timeout=20, retries=3):
             calls.append(url)
+            payloads.append(payload)
             return {"status": 200, "ok": True}
 
         original = acc.http_post
         acc.http_post = fake_post
         try:
-            rc = acc.main(["apply", "--worthy", str(self.worthy), "--indexnow-key", "k", "--engines", "indexnow", "--ledger", str(self.ledger)])
+            rc = acc.main(["apply", "--worthy", str(self.worthy), "--site", "https://kaca.co.id", "--indexnow-key", "k", "--engines", "indexnow", "--ledger", str(self.ledger)])
         finally:
             acc.http_post = original
         self.assertEqual(rc, 0)
@@ -124,6 +126,20 @@ class CommandTest(unittest.TestCase):
         self.assertIn("/a", data["urls"])
         self.assertIn("indexnow", data["urls"]["/a"]["submitted"])
         self.assertGreaterEqual(len(calls), 1)
+        self.assertTrue(all(u.startswith("https://kaca.co.id/") for u in payloads[0]["urlList"]))
+        self.assertEqual(payloads[0]["keyLocation"], "https://kaca.co.id/k.txt")
+
+    def test_apply_fails_when_nothing_submitted(self):
+        def reject(url, payload, headers, timeout=20, retries=3):
+            return {"status": 422, "ok": False}
+
+        original = acc.http_post
+        acc.http_post = reject
+        try:
+            rc = acc.main(["apply", "--worthy", str(self.worthy), "--site", "https://kaca.co.id", "--indexnow-key", "k", "--engines", "indexnow", "--ledger", str(self.ledger)])
+        finally:
+            acc.http_post = original
+        self.assertEqual(rc, 1)
 
     def test_resolve_key_from_file(self):
         kf = self.root / "kf.txt"

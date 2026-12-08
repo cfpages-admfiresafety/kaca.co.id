@@ -253,16 +253,21 @@ def cmd_apply(args: argparse.Namespace) -> int:
         entry = ledger["urls"].setdefault(url, {"first_seen": today, "attempts": 0, "actions": [], "submitted": {}})
         entry["attempts"] = entry.get("attempts", 0) + 1
 
+    absolute = {u: site.rstrip("/") + (u if u.startswith("/") else "/" + u) for u in urls}
+    total_submitted = 0
+    total_pending = 0
     for engine in engine_names:
         endpoint = INDEXNOW_ENDPOINTS[engine]
         pending = [u for u in urls if not recent_submit(ledger["urls"][u], engine, reference)]
+        total_pending += len(pending)
         statuses = []
         for batch in chunked(pending, BATCH_LIMIT):
-            payload = build_indexnow_payload(host, key, key_location, batch)
+            payload = build_indexnow_payload(host, key, key_location, [absolute[u] for u in batch])
             res = http_post(endpoint, payload, {})
             statuses.append({"count": len(batch), "status": res.get("status"), "ok": res.get("ok")})
             if res.get("ok"):
                 stamp = now_iso()
+                total_submitted += len(batch)
                 for u in batch:
                     ledger["urls"][u]["submitted"][engine] = stamp
                     if engine not in ledger["urls"][u]["actions"]:
@@ -284,6 +289,9 @@ def cmd_apply(args: argparse.Namespace) -> int:
             lines.append(f"| {engine} | {e['submitted']} | {e['skipped_recent']} |")
         lines.append("")
         write_if_changed(Path(args.report), "\n".join(lines))
+    if total_submitted == 0 and total_pending > 0:
+        print(json.dumps({"status": "error", "reason": "no URLs accepted by IndexNow; check key/keyLocation and absolute URLs", "per_engine": summary["per_engine"]}))
+        return 1
     print(json.dumps({k: summary[k] for k in ("status", "site", "urls", "engines", "purge")}, indent=2))
     return 0
 
