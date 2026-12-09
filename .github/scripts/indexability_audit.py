@@ -594,6 +594,17 @@ def build_report(results: dict, site: str, today: str, dup_threshold: float, rol
     return "\n".join(lines)
 
 
+def resolve_sitemap(root: Path, requested: str) -> Path | None:
+    candidate = root / requested
+    if candidate.is_file():
+        return candidate
+    for name in ("sitemap.xml", "sitemap-complete.xml", "sitemap_index.xml", "sitemap-index.xml", "sitemap1.xml"):
+        alt = root / name
+        if alt.is_file():
+            return alt
+    return None
+
+
 def parse_args(argv: list[str]) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Per-URL indexability audit")
     parser.add_argument("command", nargs="?", default="audit", choices=["audit", "verify"])
@@ -633,10 +644,10 @@ def run(args: argparse.Namespace) -> int:
         robots_disallow = disallow
         sitemap_declared = bool(sitemap_line)
     sitemap: dict[str, str] = {}
-    sitemap_path = root / args.sitemap
-    if sitemap_path.is_file():
+    sitemap_path = resolve_sitemap(root, args.sitemap)
+    if sitemap_path is not None:
         sitemap = parse_sitemap(sitemap_path.read_text(encoding="utf-8", errors="replace"))
-    if not sitemap_declared and sitemap_path.is_file():
+    if not sitemap_declared and sitemap_path is not None:
         sitemap_declared = True
 
     brand = args.brand

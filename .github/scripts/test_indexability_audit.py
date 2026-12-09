@@ -72,6 +72,16 @@ class HelpersTest(unittest.TestCase):
         self.assertAlmostEqual(ia.jaccard(a, b), 1.0)
         self.assertLess(ia.jaccard(a, c), 0.2)
 
+    def test_resolve_sitemap_autodetect(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = pathlib.Path(d)
+            (root / "sitemap-complete.xml").write_text("<urlset></urlset>", encoding="utf-8")
+            found = ia.resolve_sitemap(root, "sitemap.xml")
+            self.assertIsNotNone(found)
+            self.assertEqual(found.name, "sitemap-complete.xml")
+        with tempfile.TemporaryDirectory() as d2:
+            self.assertIsNone(ia.resolve_sitemap(pathlib.Path(d2), "sitemap.xml"))
+
 
 class ParserTest(unittest.TestCase):
     def test_extracts_signals(self):
