@@ -1,7 +1,7 @@
 # Indexability Audit
 
 - Site: `https://kaca.co.id`
-- Date: 2026-12-08
+- Date: 2026-12-09
 - Near-duplicate cutoff: 0.75
 - Scope: tracked `.html` files (repo is source of truth)
 
