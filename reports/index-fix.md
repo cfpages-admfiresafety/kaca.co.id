@@ -1,6 +1,6 @@
 # Index Fix Report
 
-- Mode: dry-run
+- Mode: apply
 - Fixes: canonical, noindex, title, meta_description, images_alt, schema, sitemap
 - Files scanned: 717
 - Files changed: 1
@@ -10,7 +10,6 @@
 | Fix | Changes |
 |---|---:|
 | canonical | 1 |
-| sitemap | 222 |
 
 ## Self-verification (audit before vs after)
 
