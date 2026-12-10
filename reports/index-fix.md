@@ -1,6 +1,6 @@
 # Index Fix Report
 
-- Mode: dry-run
+- Mode: apply
 - Fixes: canonical, noindex, title, meta_description, images_alt, schema, sitemap
 - Files scanned: 717
 - Files changed: 713
